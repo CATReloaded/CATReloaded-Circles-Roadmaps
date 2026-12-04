@@ -1,22 +1,22 @@
-# Week 7: Payment Integration with Paymob
+# Week 6: Maps & Google Map Integration
 
 ## 🎯 Objective
 
 By the end of this week, you will:
 
-- Understand the basics of **electronic payment gateways**.
-- Integrate **Paymob payment gateway** in Flutter applications.
-- Handle **payment requests, responses, and transactions**.
-- Build a **complete payment flow** from initiation to confirmation in your app.
-- Learn best practices for **secure payment handling** in Flutter.
+- Understand the basics of **maps in Flutter** and how they work.
+- Learn about **map service providers** and **map tiles**.
+- Configure **Google Maps** for Flutter, including API keys and integration steps.
+- Handle **permissions** required for location services using Flutter.
+- Build interactive **Google Maps** in your Flutter projects.
 
 ## 📚 Content
 
-- **🎥 YouTube Playlist (Payment in Flutter with Paymob):** [Paymob Payment Integration in Flutter](https://youtube.com/playlist?list=PL41hvuiq3bcnlfsKcQ7vwf4pjModyV0F8&si=R8Ql9aB2aqrd36Dc)
+- **🎥 YouTube Playlist (Maps in Flutter – Mohamed EL-Helbawy):** [Introduction to Maps & Google Map Integration](https://www.youtube.com/playlist?list=PL5jcF-FcaT8BJbn_DYo_5BEkPgwN80rBE)
 
 ## 🧩 Optional Resources
 
-- [Paymob Developer Documentation](https://docs.paymob.com/)
-- [Flutter HTTP Package](https://pub.dev/packages/http)
-- [Flutter Secure Storage](https://pub.dev/packages/flutter_secure_storage)
-- [Handling Transactions & Payment States in Flutter](https://docs.flutter.dev/development/data-and-backend/networking)
+- [Google Maps Flutter Plugin](https://pub.dev/packages/google_maps_flutter)
+- [Flutter Permission Handler](https://pub.dev/packages/permission_handler)
+- [Flutter Location Package](https://pub.dev/packages/location)
+- [Google Maps Platform Documentation](https://developers.google.com/maps/documentation)

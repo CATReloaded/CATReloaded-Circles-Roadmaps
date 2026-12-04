@@ -1,26 +1,30 @@
-# Week 10: CI/CD, Flavors & App Distribution
+# Week 9: Testing in Flutter
 
 ## 🎯 Objective
 
 By the end of this week, you will:
 
-- Understand the **CI/CD workflow** in mobile and Flutter development.
-- Learn how to configure **Flutter build flavors** for:
-  - Development  
-  - Staging  
-  - Production  
-- Automate builds using **GitHub Actions**.
-- Distribute pre-release builds to testers using **Firebase App Distribution**.
-- Explore **Fastlane** to automate Android and iOS release processes.
+- Understand the **importance of testing** in Flutter applications.
+- Learn the different **types of tests**:
+  - **Unit Tests** – Test individual functions, classes, or methods.
+  - **Widget Tests** – Test UI components and widget behavior.
+- Use **Flutter’s testing framework** and tools effectively.
+- Run tests and interpret **test results** to ensure code quality.
 
 ## 📚 Content
 
-  -**🎥 YouTube Playlist (13 -> 18):** [Flutter Advanced Complete Course](https://www.youtube.com/playlist?list=PLwWuxCLlF_ucnfkI-_yNRCOTI-yJa5N-a)
+- **🎥 Flutter Testing Tutorials:**
+  - [Flutter Unit & Widget Testing - Mohamed Waleed ](https://www.youtube.com/playlist?list=PLlRZKWfoX1JsTRZqCwVM9dNsyWKZ1BOg8)
 
 ## 🧩 Optional Resources
 
-- [Flutter Continuous Delivery Documentation](https://docs.flutter.dev/deployment/cd)
-- [Flutter Flavors Guide](https://docs.flutter.dev/deployment/flavors)
-- [GitHub Actions Documentation](https://docs.github.com/en/actions)
-- [Firebase App Distribution](https://firebase.google.com/docs/app-distribution)
-- [Fastlane Documentation](https://docs.fastlane.tools/)
+- [Integration Testing with Flutter](https://docs.flutter.dev/testing/integration-tests)
+- [Mockito – Dart Mocking Library](https://pub.dev/packages/mockito)
+- [Effective Dart – Testing Guidelines](https://dart.dev/guides/testing)
+
+<!-- ## 🛠️ Practical Exercises
+
+- Write **unit tests** for a sample Flutter class or function.
+- Create **widget tests** for a login form or custom widget.
+- Build **integration tests** for a simple app flow (e.g., login → homepage → logout).
+- Use **mock services** to simulate API responses in tests.   -->
