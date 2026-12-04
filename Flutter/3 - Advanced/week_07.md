@@ -1,22 +1,31 @@
-# Week 6: Maps & Google Map Integration
+# Week 5: MVVM & Clean Architecture
 
 ## 🎯 Objective
 
 By the end of this week, you will:
 
-- Understand the basics of **maps in Flutter** and how they work.
-- Learn about **map service providers** and **map tiles**.
-- Configure **Google Maps** for Flutter, including API keys and integration steps.
-- Handle **permissions** required for location services using Flutter.
-- Build interactive **Google Maps** in your Flutter projects.
+- Understand **MVVM architecture** in Flutter and how to separate concerns:
+
+  - **View** – UI layer
+  - **ViewModel** – Business logic and state management
+  - **Model** – Data layer
+  - Implement **Repository pattern** and **Dependency Injection (DI)** for scalable apps
+  - Connect MVVM with **API projects** for real-world applications
+
+- Learn **Clean Architecture** principles in Flutter:
+  - Structure projects into **Domain, Data, and Presentation layers**
+  - Implement **Entities, Repositories, and Use Cases**
+  - Connect **Blocs or State Management** with the presentation layer
+  - Apply **Dependency Injection** and maintain separation of concerns
+  - Build **UI pages** for posts, add/update, and detail views
 
 ## 📚 Content
 
-- **🎥 YouTube Playlist (Maps in Flutter – Mohamed EL-Helbawy):** [Introduction to Maps & Google Map Integration](https://www.youtube.com/playlist?list=PL5jcF-FcaT8BJbn_DYo_5BEkPgwN80rBE)
+- **🎥 Flutter MVVM Playlist:** [Flutter MVVM – Mohamed Fathy Taha](https://www.youtube.com/playlist?list=PL3aG1K3LWCrfvjEBkx3ujAtg7yK0zzTiY&si=5cmqLU0QJksfEH2C)
+- **🎥 Flutter Clean Architecture Playlist:** [Flutter Clean Architecture – Rabee Omran](https://youtube.com/playlist?list=PLwJ4sQ79Ehm69Bmed-XrRCc-_H1R3nWhd&si=uH8-X7nezokaHFJP)
 
 ## 🧩 Optional Resources
 
-- [Google Maps Flutter Plugin](https://pub.dev/packages/google_maps_flutter)
-- [Flutter Permission Handler](https://pub.dev/packages/permission_handler)
-- [Flutter Location Package](https://pub.dev/packages/location)
-- [Google Maps Platform Documentation](https://developers.google.com/maps/documentation)
+- [MVVM Design Pattern – Flutter Docs](https://docs.flutter.dev/development/data-and-backend/state-mgmt/simple)
+- [Clean Architecture – Uncle Bob Summary](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html)
+- [Flutter Best Practices – Project Structure](https://docs.flutter.dev/development/tools/project-structure)

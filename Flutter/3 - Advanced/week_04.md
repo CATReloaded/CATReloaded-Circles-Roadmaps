@@ -1,33 +1,23 @@
-# Week 4: Animation Basics
+# Week 4: Backend Integration with Supabase
 
 ## 🎯 Objective
 
 By the end of this week, you will:
 
-- Understand the **role of animations** in improving user experience.
-- Learn the difference between:
-  - **Implicit animations** (simple, built-in transitions).
-  - **Explicit animations** using animation controllers.
-- Work with common Flutter animation widgets such as:
-  - `AnimatedContainer`
-  - `AnimatedOpacity`
-  - `Hero`
-  - `TweenAnimationBuilder`
-- Use **AnimationController**, **Tween**, and **Curves** to build custom animations.
-- Apply animations to **page transitions, lists, and UI interactions** in real apps.
+- Understand **Supabase** as an open-source Backend-as-a-Service (BaaS) powered by PostgreSQL and how it compares to Firebase.
+- Connect a **Flutter application to Supabase** using the `supabase_flutter` package.
+- Perform **database CRUD operations** (Create, Read, Update, Delete) with PostgreSQL tables.
+- Implement **user authentication** and configure **Row Level Security (RLS)** policies to protect user data.
+- Handle **file uploading and cloud storage** using Supabase Storage.
 
 ## 📚 Content
 
-- **🎥 Flutter Animations Tutorials:**
-  - [Flutter Animation Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gP1qg8yj-Jokef29VRCLt1&si=8VgAN0l5axtcUiaY)
-
-- **🎥 Extra Content From Flutter Team:**
-  - [Making Animations in Flutter](https://youtube.com/playlist?list=PLjxrf2q8roU2v6UqYlt_KPaXlnjbYySua&si=cX6gJoOxHVr1LUkv)
-  
+- **🎥 YouTube Playlist:** [Flutter & Supabase – Nabil AL Amawi](https://www.youtube.com/playlist?list=PLJenKFyfxu67INYUlUKwR0ZyDIF3LbLXr)
 
 ## 🧩 Optional Resources
 
-- [Flutter Animation Overview](https://docs.flutter.dev/ui/animations)
-- [Implicit Animations in Flutter](https://docs.flutter.dev/ui/animations/implicit-animations)
-- [Animation and Motion Widgets Catalog](https://docs.flutter.dev/ui/widgets/animation)
-- [Hero Animations Guide](https://docs.flutter.dev/ui/animations/hero-animations)
+- [Supabase Flutter Documentation](https://supabase.com/docs/reference/dart/introduction)
+- [supabase_flutter Package (pub.dev)](https://pub.dev/packages/supabase_flutter)
+- [Supabase Auth Guide](https://supabase.com/docs/guides/auth)
+- [Row Level Security (RLS) – Supabase Docs](https://supabase.com/docs/guides/database/postgres/row-level-security)
+- [Supabase Storage Documentation](https://supabase.com/docs/guides/storage)

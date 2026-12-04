@@ -1,31 +1,30 @@
-# Week 5: MVVM & Clean Architecture
+# Week 4: SOLID Principles & Clean Code
 
 ## 🎯 Objective
 
 By the end of this week, you will:
 
-- Understand **MVVM architecture** in Flutter and how to separate concerns:
-
-  - **View** – UI layer
-  - **ViewModel** – Business logic and state management
-  - **Model** – Data layer
-  - Implement **Repository pattern** and **Dependency Injection (DI)** for scalable apps
-  - Connect MVVM with **API projects** for real-world applications
-
-- Learn **Clean Architecture** principles in Flutter:
-  - Structure projects into **Domain, Data, and Presentation layers**
-  - Implement **Entities, Repositories, and Use Cases**
-  - Connect **Blocs or State Management** with the presentation layer
-  - Apply **Dependency Injection** and maintain separation of concerns
-  - Build **UI pages** for posts, add/update, and detail views
+- Understand the **SOLID principles** and how to apply them in Flutter development:
+  - **Single Responsibility Principle (SRP)**
+  - **Open-Closed Principle (OCP)**
+  - **Liskov Substitution Principle (LSP)**
+  - **Interface Segregation Principle (ISP)**
+  - **Dependency Inversion Principle (DIP)**
+- Learn the **core concepts of clean code** to write readable, maintainable, and scalable Flutter applications:
+  - Writing **meaningful names**
+  - Organizing **functions and classes**
+  - Proper use of **comments**
+  - Code **formatting and structure**
+  - Handling **errors and boundaries**
+  - Using **objects and data structures** effectively
 
 ## 📚 Content
 
-- **🎥 Flutter MVVM Playlist:** [Flutter MVVM – Mohamed Fathy Taha](https://www.youtube.com/playlist?list=PL3aG1K3LWCrfvjEBkx3ujAtg7yK0zzTiY&si=5cmqLU0QJksfEH2C)
-- **🎥 Flutter Clean Architecture Playlist:** [Flutter Clean Architecture – Rabee Omran](https://youtube.com/playlist?list=PLwJ4sQ79Ehm69Bmed-XrRCc-_H1R3nWhd&si=uH8-X7nezokaHFJP)
+- **🎥 SOLID Principles Playlist:** [SOLID Principles in Arabic – Omar Ahmed](https://youtube.com/playlist?list=PLwWuxCLlF_uevri_OpofVLXkRRFnZ7TSV&si=zUSrHJ2HdtTqClwD)
+- **🎥 Clean Code Playlist:** [Clean Code Book – Omar Ahmed](https://youtube.com/playlist?list=PLwWuxCLlF_ufTMlXoJlQvImqz9wIfcWsX&si=Qt2tP0B6T-P7Ohfi)
 
 ## 🧩 Optional Resources
 
-- [MVVM Design Pattern – Flutter Docs](https://docs.flutter.dev/development/data-and-backend/state-mgmt/simple)
-- [Clean Architecture – Uncle Bob Summary](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html)
-- [Flutter Best Practices – Project Structure](https://docs.flutter.dev/development/tools/project-structure)
+- [SOLID Principles – Wikipedia](https://en.wikipedia.org/wiki/SOLID)
+- [Clean Code Book – Official Summary](https://www.oreilly.com/library/view/clean-code/9780136083238/)
+- [Flutter Best Practices & Code Style](https://docs.flutter.dev/development/tools/formatting)

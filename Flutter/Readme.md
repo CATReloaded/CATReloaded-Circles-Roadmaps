@@ -94,6 +94,7 @@ Covers real-world app development topics:
 - State Management with Bloc/Cubit
 - Firebase Auth & Firestore
 - Firebase Messaging & Storage
+- Supabase
 - Animations
 - SOLID + Clean Code
 - MVVM
@@ -102,20 +103,23 @@ Covers real-world app development topics:
 - Online Payments (PayMob)
 - Open-source contribution
 - Testing
+- AI-Assisted Development (MCP Servers & Gemini CLI)
 
 ### Weeks:
 
 - [**Week 1: Advanced State Management with BLoC**](./3%20-%20Advanced/week_01.md)
 - [**Week 2: Firebase Authentication & Firestore CRUD**](./3%20-%20Advanced/week_02.md)
 - [**Week 3: File Upload & Cloud Messaging**](./3%20-%20Advanced/week_03.md)
-- [**Week 4: Animation Basics**](./3%20-%20Advanced/week_04.md)
-- [**Week 5: SOLID Principles & Clean Code**](./3%20-%20Advanced/week_05.md)
-- [**Week 6: MVVM & Clean Architecture**](./3%20-%20Advanced/week_06.md)
-- [**Week 7: Maps & Google Map Integration**](./3%20-%20Advanced/week_07.md)
-- [**Week 8: Payment Integration with Paymob**](./3%20-%20Advanced/week_08.md)
-- [**Week 9: Open-Source Contribution & Package Publishing**](./3%20-%20Advanced/week_09.md)
-- [**Week 10: Testing in Flutter**](./3%20-%20Advanced/week_10.md)
-- [**Week 11: CI/CD, Flavors & App Distribution**](./3%20-%20Advanced/week_11.md)
+- [**Week 4: Backend Integration with Supabase**](./3%20-%20Advanced/week_04.md)
+- [**Week 5: Animation Basics**](./3%20-%20Advanced/week_05.md)
+- [**Week 6: SOLID Principles & Clean Code**](./3%20-%20Advanced/week_06.md)
+- [**Week 7: MVVM & Clean Architecture**](./3%20-%20Advanced/week_07.md)
+- [**Week 8: Maps & Google Map Integration**](./3%20-%20Advanced/week_08.md)
+- [**Week 9: Payment Integration with Paymob**](./3%20-%20Advanced/week_09.md)
+- [**Week 10: Open-Source Contribution & Package Publishing**](./3%20-%20Advanced/week_10.md)
+- [**Week 11: Testing in Flutter**](./3%20-%20Advanced/week_11.md)
+- [**Week 12: CI/CD, Flavors & App Distribution**](./3%20-%20Advanced/week_12.md)
+- [**Week 13: AI-Assisted Flutter Workflow with MCP Servers & Gemini CLI**](./3%20-%20Advanced/week_13.md)
 
 ---
 

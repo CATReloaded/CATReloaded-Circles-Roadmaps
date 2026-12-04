@@ -1,31 +1,22 @@
-# Week 8: Open-Source Contribution & Package Publishing
+# Week 7: Payment Integration with Paymob
 
 ## 🎯 Objective
 
 By the end of this week, you will:
 
-- Understand the **importance of open-source contributions** in Flutter and Dart.
-- Learn how to **create, structure, and publish Flutter/Dart packages** to pub.dev.
-- Gain practical experience with **forking, cloning, and contributing** to open-source projects.
-- Follow best practices for **documentation, testing, and versioning** in packages.
-- Improve **collaboration skills** through pull requests, code reviews, and issue tracking.
+- Understand the basics of **electronic payment gateways**.
+- Integrate **Paymob payment gateway** in Flutter applications.
+- Handle **payment requests, responses, and transactions**.
+- Build a **complete payment flow** from initiation to confirmation in your app.
+- Learn best practices for **secure payment handling** in Flutter.
 
 ## 📚 Content
 
-- **🎥 Creating & Publishing Packages** – [Create Flutter Package and Publish](https://www.youtube.com/watch?v=5qqi7ma8EOc)
-- **🎥 How to Contribute to Open Source** – [FreeCodeCamp](https://www.youtube.com/watch?v=yzeVMecydCE)
+- **🎥 YouTube Playlist (Payment in Flutter with Paymob):** [Paymob Payment Integration in Flutter](https://youtube.com/playlist?list=PL41hvuiq3bcnlfsKcQ7vwf4pjModyV0F8&si=R8Ql9aB2aqrd36Dc)
 
 ## 🧩 Optional Resources
 
-- [Publishing Packages – Dart Dev](https://dart.dev/tools/pub/publishing)
-- [Creating Packages – Flutter Docs](https://docs.flutter.dev/development/packages-and-plugins/developing-packages)
-- [GitHub Open Source Contribution Guide](https://opensource.guide/how-to-contribute/)
-- [Effective Dart – Style Guide](https://dart.dev/guides/language/effective-dart)
-
-<!-- ## 🛠️ Practical Exercises
-
-- Create a **simple Flutter package** (widget, utility, or plugin).
-- Add **documentation, examples, and tests** to your package.
-- Publish the package to **pub.dev**.
-- Fork and contribute a **small bug fix or feature** to an existing Flutter open-source project on GitHub.
-- Submit a **pull request** and experience the code review process.   -->
+- [Paymob Developer Documentation](https://docs.paymob.com/)
+- [Flutter HTTP Package](https://pub.dev/packages/http)
+- [Flutter Secure Storage](https://pub.dev/packages/flutter_secure_storage)
+- [Handling Transactions & Payment States in Flutter](https://docs.flutter.dev/development/data-and-backend/networking)
